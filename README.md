@@ -2,7 +2,7 @@
 
 # 👋 Olá! Eu sou Pedro Renan
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o;Front-end+%7C+Full+Stack;Game+Development;Transformando+ideias+em+projetos!" alt="Texto animado de apresentação" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o;Backend+%7C+Full+Stack;Game+Development;Transformando+ideias+em+projetos!" alt="Texto animado de apresentação" />
 
 **Transformando ideias em experiências digitais, uma linha de código por vez.**
 
